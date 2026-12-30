@@ -1,0 +1,6 @@
+project_id                 = "your-gcp-project-id"
+region                     = "us-central1"
+environment                = "staging"
+container_image            = "us-central1-docker.pkg.dev/your-gcp-project-id/voyage-concierge/agent:latest"
+enable_cloud_sql           = true
+hitl_booking_threshold_usd = 500
